@@ -1,0 +1,6 @@
+{
+  "LOGIN_USERNAME": "//input[@id='username']",
+  "LOGIN_PASSWORD": "//input[@id='password']",
+  "LOGIN_BTN" : "//button[@id='submit']"
+
+}
